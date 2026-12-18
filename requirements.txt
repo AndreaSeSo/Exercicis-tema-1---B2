@@ -1,0 +1,10 @@
+Pillow
+click
+cycler
+matplotlib
+nltk
+pandas
+pluggy
+pytest
+tqdm
+
